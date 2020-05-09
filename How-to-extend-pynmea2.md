@@ -95,13 +95,13 @@ class GRME(GRM):
     ...
 ```
 
-### Case 3
+#### Case 3
 Sometime, the thing after manufacturer code (3 characters) is fixed. This could be manufacturer want to use more than 3 characters for there code. All this fixed characters goes to data[0], and then data[1] determines sentence type.
 
 Such as the `$PIXSE,STATUS, ` sentence shows below: 
 
 ``` python
-## IXSE sentence
+# IXSE sentence
 class IXS(ProprietarySentence):
     sentence_types = {}
 
